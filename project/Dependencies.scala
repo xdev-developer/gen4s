@@ -15,7 +15,7 @@ object Dependencies {
     val fs2Kafka          = "3.9.1"
     val log4cats          = "2.8.0"
     val pureConfig        = "0.17.11"
-    val sttp              = "3.11.0"
+    val sttp              = "3.11.1"
     var refined           = "0.11.4"
     val parserCombinators = "2.5.0"
     val csv               = "2.0.0"
